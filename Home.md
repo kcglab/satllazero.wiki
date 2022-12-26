@@ -33,11 +33,6 @@ This project relies on several third party libraries:
 
 # SATLLA-0 team
 
-The main TinyGS developer team is:
-
-- [4m1g0](https://github.com/4m1g0)
-- [G4lile0](https://github.com/G4lile0)
-- [gmag11](https://github.com/gmag11)
 
 # Contributors
 
