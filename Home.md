@@ -12,6 +12,22 @@ This library is mainly intended for a nanosatellite flight software. However, sp
 In order to promote educational projects while reducing costs, satellite boards can be self-manufactured through an online site. If it is economically feasible, we recommend building two nanosatellites at once. In our experience, there are no two identical modules.
 
 # Install
+SATLLA-0 is written in Arduino, and can be installed via Arduino, Teensyduino or any other IDE supporting Arduino.
+
+## Supported Hardware
+
+**SAT0_Master**
+- Teensy 3.x (Preferred 3.6 or 3.5)
+- Teensy 4.x (Preferred 4.1)
+
+**SAT0_Ground**
+- Heltec WIFI LoRa 32
+- Teensy 3.x
+- TTGO T-Beam
+- TTGO T_3 V1.6
+
+**SAT0_OBC**
+- RPI 0
 
 # Configuration
 
