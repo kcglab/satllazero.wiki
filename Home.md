@@ -41,17 +41,20 @@ In each library there is a settings.h file that contains the possible settings f
 * LORA_SX128X_ENABLE: Enable LoRa SX128x (2.4 GHz)
 * EEPROM_ENABLE: Enable EEPROM.
 * SD_ENABLE: Enable SD Card functions. 
-* BBSTR_BQ27441_ENABLE: Enable SparkFun BQ27441 fuel gauge for lithium polymer (LiPo) batteries
-* MODELED_ENABLE
-* WDT_ENABLE
-* WD_MAX6369_ENABLE
-* MAINLED_ENABLE
-* LASER_ENABLE
-* IMU_LSM6DS33_ENABLE
-* NTC_ENABLE
-* RPI_ENABLE
-* RTC_ENABLE
-* TNSYFS_ENABLE
+* BBSTR_BQ27441_ENABLE: Enable SparkFun BQ27441 - Fuel gauge for lithium polymer (LiPo) batteries.
+* MODELED_ENABLE: Enable a mode LED indicator.
+* WDT_ENABLE: Enable Teensy 4.x Watchdog. Disable WD_MAX6369.  
+* WD_MAX6369_ENABLE: Enable MAX6369 watchdog. Disable WDT.
+* MAINLED_ENABLE: Enable the main LED matrix.
+* LASER_ENABLE: Enable Laser.
+* IMU_LSM6DS33_ENABLE: Enable Adafruit IMU.
+* NTC_ENABLE: Enable two Negative Temperature Coefficient (NTC) thermistors.
+* RPI_ENABLE: Enable OBC communication.
+* RTC_ENABLE: Enable real time clock.
+* TNSYFS_ENABLE: Enable Teensy 4.1 Flash Memory.
+
+
+**SAT0_Ground**
 
 # Community
 
