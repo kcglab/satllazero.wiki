@@ -60,7 +60,11 @@ This project relies on several third party libraries:
 
 **Controller**
 
-**Mission 15: Photo**
+**Mission 15: SatImageTaking**
+OBC's picture taking mission.
+Input: 1. String - outputFolder. 2. List<int> - parameters_list, that holds the parameters for the mission.
+According to parameters_list[0] we determine the mission type, and derive the rest of the parameters from the list accordingly.
+The output is depended on the mission type but in general we can expect 2 pictures(Img.jpeg, icon.jpeg) and a binary meta file(_metafile.bin).
 
 
 # SATLLA-0 team
