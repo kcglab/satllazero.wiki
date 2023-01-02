@@ -56,6 +56,13 @@ This project relies on several third party libraries:
 - RadioLib
 - ArduinoJson
 
+# Missions
+
+**Controller**
+
+**Mission 15: Photo**
+
+
 # SATLLA-0 team
 
 
