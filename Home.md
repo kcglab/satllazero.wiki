@@ -37,11 +37,11 @@ In each library there is a settings.h file that contains the possible settings f
 * GPS_ENABLE: Enable GPS module using TinyGPSPlus library.
 * LORA_SX1278_ENABLE: Enable LoRa SX1278
 * LORA_SX127X_ENABLE: Enable LoRa SX127x (433 GHz)
-* LORA_RL_SX1278_ENABLE: Enable LoRa SX1278 usinf RadioLib library.
+* LORA_RL_SX1278_ENABLE: Enable LoRa SX1278 using RadioLib library.
 * LORA_SX128X_ENABLE: Enable LoRa SX128x (2.4 GHz)
-* EEPROM_ENABLE
-* SD_ENABLE 0
-* BBSTR_BQ27441_ENABLE
+* EEPROM_ENABLE: Enable EEPROM.
+* SD_ENABLE: Enable SD Card functions. 
+* BBSTR_BQ27441_ENABLE: Enable SparkFun BQ27441 fuel gauge for lithium polymer (LiPo) batteries
 * MODELED_ENABLE
 * WDT_ENABLE
 * WD_MAX6369_ENABLE
@@ -78,12 +78,13 @@ This project relies on several third party libraries:
 
 **Controller**
 
-**Mission 15: SatImageTaking**
-OBC's picture taking mission.
-Input: 1. String - outputFolder. 2. List<int> - parameters_list, that holds the parameters for the mission.
-According to parameters_list[0] we determine the mission type, and derive the rest of the parameters from the list accordingly.
-The output is depended on the mission type but in general we can expect 2 pictures(Img.jpeg, icon.jpeg) and a binary meta file(_metafile.bin).
+**Mission 15: SatImageTaking**: <br>
+Description: OBC's picture taking mission.
+Params: 1. String - outputFolder. 2. List (int) - parameters_list, that holds the parameters for the mission.
 
+According to parameters_list[0] we determine the mission type, and derive the rest of the parameters from the list accordingly.
+
+Output: Depended on the mission type but in general we can expect 2 pictures (Img.jpeg, icon.jpeg) and a binary meta file(_metafile.bin).
 
 # SATLLA-0 team
 
