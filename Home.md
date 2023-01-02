@@ -82,17 +82,24 @@ This project relies on several third party libraries:
 **Controller**<br>
 Description: OBC's main module, controls the operation and runs the missions.
 operation starts at "msgArrived" function.<br>
-Params: <ul><li>bytearray - msgByte</li></ul>
-According to the parameters in msgByte we determine the command (CmdTypes) that dictates the mission.<br>
-Output: mission depended.
+Params:
+* msgByte (bytearray)
 
-<br>**Mission 15: SatImageTaking** <br>
+According to the parameters in msgByte we determine the command (CmdTypes) that dictates the mission.<br>
+Output:
+* mission depended.
+
+**Mission 15: SatImageTaking** <br>
 Description: OBC's picture taking mission.<br>
-Params: <ul><li>String - outputFolder.</li> <li>List (int) - parameters_list, that holds the parameters for the mission.</li></ul>
+Params:
+* String - outputFolder.
+* List (int) - parameters_list, that holds the parameters for the mission.
 
 According to parameters_list[0] we determine the mission type, and derive the rest of the parameters from the list accordingly.
 
-Output: Depended on the mission type but in general we can expect<ul><li> 2 Images - Img.jpeg, icon.jpeg</li> <li>a binary meta file - _metafile.bin</li></ul>
+Output: Depended on the mission type but in general we can expect:
+* 2 Images - Img.jpeg, icon.jpeg
+* A binary meta file - _metafile.bin
 
 # SATLLA-0 team
 
