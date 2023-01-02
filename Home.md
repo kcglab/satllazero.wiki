@@ -31,9 +31,27 @@ SATLLA-0 is written in Arduino, and can be installed via Arduino, Teensyduino or
 
 # Configuration
 
-# Main data website
+In each library there is a settings.h file that contains the possible settings for that library. Setting 1 adds the module to the library, setting 0 removes it.
 
-# Local data access
+**SAT0_Master**
+* GPS_ENABLE: Enable GPS module using TinyGPSPlus library.
+* LORA_SX1278_ENABLE: Enable LoRa SX1278
+* LORA_SX127X_ENABLE: Enable LoRa SX127x (433 GHz)
+* LORA_RL_SX1278_ENABLE: Enable LoRa SX1278 usinf RadioLib library.
+* LORA_SX128X_ENABLE: Enable LoRa SX128x (2.4 GHz)
+* EEPROM_ENABLE
+* SD_ENABLE 0
+* BBSTR_BQ27441_ENABLE
+* MODELED_ENABLE
+* WDT_ENABLE
+* WD_MAX6369_ENABLE
+* MAINLED_ENABLE
+* LASER_ENABLE
+* IMU_LSM6DS33_ENABLE
+* NTC_ENABLE
+* RPI_ENABLE
+* RTC_ENABLE
+* TNSYFS_ENABLE
 
 # Community
 
