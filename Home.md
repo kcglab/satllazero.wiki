@@ -14,6 +14,18 @@ In order to promote educational projects while reducing costs, satellite boards 
 # Install
 SATLLA-0 is written in Arduino, and can be installed via Arduino, Teensyduino or any other IDE supporting Arduino.
 
+**OBC - Raspberry Pi Z2**
+- Install RPi OS Lite (32bit) on an SD card
+    - Set hostname
+    - Enable SSH 
+- If your using a RPi native camera:
+    - Sudo raspi-config
+    - Interface Options
+    - Legacy Camera
+    - Yes
+    - Reboot
+- Follow /SAT0_OBC/setup/setup.md
+
 ## Supported Hardware
 
 **SAT0_Master**
