@@ -86,10 +86,24 @@ In each library there is a settings.h file that contains the possible settings f
 
 # Project dependencies
 
+**SAT0 Master**<br>
 This project relies on several third party libraries:
 
-- RadioLib
-- ArduinoJson
+- [RadioLib](https://github.com/jgromes/RadioLib)
+- [ArduinoJson](https://github.com/bblanchon/ArduinoJson)
+- [EEPROM](https://github.com/PaulStoffregen/EEPROM)
+- [SparkFunBQ27441.h](https://github.com/sparkfun/SparkFun_BQ27441_Arduino_Library)
+- [LittleFS.h](https://github.com/littlefs-project/littlefs)
+- [SX128XLT](https://github.com/StuartsProjects/SX12XX-LoRa/blob/master/src/SX128XLT.h)
+- [TeensyThreads](https://github.com/ftrias/TeensyThreads)
+- [SdFat](https://github.com/greiman/SdFat)
+- [Adafruit_LSM6DS33](https://github.com/adafruit/Adafruit_LSM6DS)
+- [Adafruit_LIS3MDL](https://github.com/adafruit/Adafruit_LIS3MDL)
+- [RingBufCPP](https://github.com/wizard97/ArduinoRingBuffer)
+- [TinyGPS++](https://github.com/mikalhart/TinyGPSPlus)
+- [TimeLib](https://github.com/PaulStoffregen/Time)
+- [Watchdog_t4](https://github.com/tonton81/WDT_T4)
+
 
 # Missions
 
