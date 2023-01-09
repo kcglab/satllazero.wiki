@@ -1,3 +1,5 @@
+# Welcome to the wiki!
+
 # Overview
 **SATLLA-0** (also known as satllazero) is an open source project dedicated to the development of a complete pico-satellite.
 
@@ -24,7 +26,7 @@ SATLLA-0 is written in Arduino, and can be installed via Arduino, Teensyduino or
     - Legacy Camera
     - Yes
     - Reboot
-- Follow /SAT0_OBC/setup/setup.md
+- [Follow SETUP.MD file](https://github.com/kcglab/satllazero/blob/main/SAT0_OBC/setup/setup.md)
 
 ## Supported Hardware
 
