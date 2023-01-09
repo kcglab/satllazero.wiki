@@ -1,5 +1,3 @@
-# Welcome to the wiki!
-
 # Overview
 **SATLLA-0** (also known as satllazero) is an open source project dedicated to the development of a complete pico-satellite.
 
@@ -70,19 +68,18 @@ In each library there is a settings.h file that contains the possible settings f
 
 **SAT0_Ground**
 
-# Community
-
 # Contribute
-
-# Documentation
-
-**Getting started**
-
-**Configuration**
-
-**Useful resources**
-
-**Other**
+**How to Start Contributing**
+* Find an open issue or add a new one
+* Fork the project, make a branch
+    * Hit the fork button -> create fork
+    * Click on the “code” button and copy the path
+    * Clone the project
+    * Make a branch
+* Make your changes
+* Push your changes
+* Open a pull request and write in detail the problem and your solution
+* Keep an eye out for feedback or acceptance of the PR
 
 # Project dependencies
 
@@ -130,10 +127,16 @@ Output: Depended on the mission type but in general we can expect:
 * A binary meta file - _metafile.bin
 
 # SATLLA-0 team
-
-
-# Contributors
-
+* Boaz Ben-Moshe 
+* Rony Ronen
+* Michael Britvin
+* Zachi Ben-Shitrit 
+* Assaf Chia 
+* Shaya Sonnenberg 
+* Shai Aharon 
+* Michael Twito 
+* Revital Marble
+* Aharon Got
 
 # License
 
