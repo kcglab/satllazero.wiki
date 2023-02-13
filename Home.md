@@ -7,7 +7,7 @@ The SATLLA-0 project includes both the software and hardware of the pico satelli
 The vision of the project is to enable any science class (in high school or university) to experience the "new space" at a fraction of the price of existing solutions.
 
 # Hardware
-This library is mainly intended for a nanosatellite flight software. However, special hardware components are needed to benefit from it. The list of hardware can be found in this folder: [BOM.MD](https://github.com/kcglab/satllazero/blob/main/docs/bom.MD).
+This library is mainly intended for a nanosatellite flight software. However, special hardware components are needed to benefit from it. The list of hardware can be found in this folder: [BOM.MD](https://github.com/kcglab/satllazero/blob/main/MD/bom.MD).
 
 In order to promote educational projects while reducing costs, satellite boards can be self-manufactured through an online site. If it is economically feasible, we recommend building two nanosatellites at once. In our experience, there are no two identical modules.
 
@@ -24,7 +24,7 @@ SATLLA-0 is written in Arduino, and can be installed via Arduino, Teensyduino or
     - Legacy Camera
     - Yes
     - Reboot
-- [Follow SETUP.MD file](https://github.com/kcglab/satllazero/blob/main/SAT0_OBC/setup/setup.md)
+- [Follow SETUP.MD file](https://github.com/kcglab/satllazero/blob/main/software/SAT0_OBC/setup/setup.md)
 
 ## Supported Hardware
 
